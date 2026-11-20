@@ -932,13 +932,13 @@ public class IndexController
 											{
 												if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 													if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-														inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+														inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 													} 
 //													else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //														inn.setSpecialRuns("0");
 //													} 
 													else {
-														inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 													}
 												}
 											}
@@ -2718,13 +2718,13 @@ public class IndexController
 												{
 													if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 														if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 														} 
 //														else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //															inn.setSpecialRuns("0");
 //														} 
 														else {
-															inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 														}
 													}
 												}
@@ -2926,13 +2926,13 @@ public class IndexController
 												{
 													if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 														if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 														} 
 //														else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //															inn.setSpecialRuns("0");
 //														} 
 														else {
-															inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 														}
 													}
 												}
@@ -3412,13 +3412,13 @@ public class IndexController
 												{
 													if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 														if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 														} 
 //														else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //															inn.setSpecialRuns("0");
 //														} 
 														else {
-															inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 														}
 													}
 												}
@@ -3848,13 +3848,13 @@ public class IndexController
 													{
 														if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 															if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-																inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 															} 
 //															else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //																inn.setSpecialRuns("0");
 //															} 
 															else {
-																inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 															}
 														}
 													}
@@ -4022,13 +4022,13 @@ public class IndexController
 														{
 															if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 																if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-																	inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																	inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 																} 
 //																else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //																	inn.setSpecialRuns("0");
 //																} 
 																else {
-																	inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																	inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 																}
 															}
 														}
@@ -4112,13 +4112,13 @@ public class IndexController
 																	{
 																		if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {																	
 																			if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-																				inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																				inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 																			} 
 //																			else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //																				inn.setSpecialRuns("0");
 //																			} 
 																			else {
-																				inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																				inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 																			}
 																		}
 																	}
@@ -4154,13 +4154,13 @@ public class IndexController
 																	{
 																		if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 																			if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-																				inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																				inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 																			} 
 //																			else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //																				inn.setSpecialRuns("0");
 //																			} 
 																			else {
-																				inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																				inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 																			}
 																		}
 																	}
@@ -4491,13 +4491,13 @@ public class IndexController
 											{
 												if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 													if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-														inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+														inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 													} 
 //													else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //														inn.setSpecialRuns("0");
 //													} 
 													else {
-														inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 													}
 												}
 											}
@@ -4878,13 +4878,13 @@ public class IndexController
 //												{
 //													if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 //														if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) > 0) {
-//															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+//															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 //														} 
 //														else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //															inn.setSpecialRuns("0");
 //														} 
 //														else {
-//															inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+//															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 //														}
 //													}
 //												}
@@ -4916,13 +4916,13 @@ public class IndexController
 //												{
 //													if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 //														if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) > 0) {
-//															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+//															inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 //														} 
 //														else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //															inn.setSpecialRuns("0");
 //														} 
 //														else {
-//															inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+//															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 //														}
 //													}
 //												}
@@ -4942,13 +4942,13 @@ public class IndexController
 											{
 												if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 													if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-														inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+														inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 													} 
 //													else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //														inn.setSpecialRuns("0");
 //													} 
 													else {
-														inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 													}
 												}
 											}
@@ -5260,13 +5260,13 @@ public class IndexController
 													{
 														if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 															if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-																inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 															} 
 //															else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //																inn.setSpecialRuns("0");
 //															} 
 															else {
-																inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 															}
 														}
 													}
@@ -5317,13 +5317,13 @@ public class IndexController
 													{
 														if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 															if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-																inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 															} 
 //															else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //																inn.setSpecialRuns("0");
 //															} 
 															else {
-																inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 															}
 														}
 													}
@@ -5386,13 +5386,13 @@ public class IndexController
 														{
 															if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 																if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-																	inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																	inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 																} 
 //																else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //																	inn.setSpecialRuns("0");
 //																} 
 																else {
-																	inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+																	inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 																}
 															}
 														}
@@ -5901,13 +5901,13 @@ public class IndexController
 											{
 												if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 													if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-														inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+														inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 													} 
 //													else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //														inn.setSpecialRuns("0");
 //													} 
 													else {
-														inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 													}
 												}
 											}
@@ -5955,13 +5955,13 @@ public class IndexController
 										{
 											if(challengeEvent != null && challengeEvent.getEventBowlerNo() == bc.getPlayerId()) {
 												if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) >= 0) {
-													inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+													inn.setSpecialRuns("+" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns())));
 												} 
 //												else if((inn.getTotalRuns() - challengeEvent.getEventRuns()) - Integer.parseInt(challengeEvent.getEventSubExtra()) == 0) {
 //													inn.setSpecialRuns("0");
 //												} 
 												else {
-													inn.setSpecialRuns("-" + String.valueOf((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
+													inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
 												}
 											}
 										}
