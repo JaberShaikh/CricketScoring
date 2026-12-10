@@ -938,7 +938,7 @@ public class IndexController
 //														inn.setSpecialRuns("0");
 //													} 
 													else {
-														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 													}
 												}
 											}
@@ -2724,7 +2724,7 @@ public class IndexController
 //															inn.setSpecialRuns("0");
 //														} 
 														else {
-															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 														}
 													}
 												}
@@ -2932,7 +2932,7 @@ public class IndexController
 //															inn.setSpecialRuns("0");
 //														} 
 														else {
-															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 														}
 													}
 												}
@@ -3418,7 +3418,7 @@ public class IndexController
 //															inn.setSpecialRuns("0");
 //														} 
 														else {
-															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 														}
 													}
 												}
@@ -3854,7 +3854,7 @@ public class IndexController
 //																inn.setSpecialRuns("0");
 //															} 
 															else {
-																inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+																inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 															}
 														}
 													}
@@ -4028,7 +4028,7 @@ public class IndexController
 //																	inn.setSpecialRuns("0");
 //																} 
 																else {
-																	inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+																	inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 																}
 															}
 														}
@@ -4118,7 +4118,7 @@ public class IndexController
 //																				inn.setSpecialRuns("0");
 //																			} 
 																			else {
-																				inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+																				inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 																			}
 																		}
 																	}
@@ -4160,7 +4160,7 @@ public class IndexController
 //																				inn.setSpecialRuns("0");
 //																			} 
 																			else {
-																				inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+																				inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 																			}
 																		}
 																	}
@@ -4497,7 +4497,7 @@ public class IndexController
 //														inn.setSpecialRuns("0");
 //													} 
 													else {
-														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 													}
 												}
 											}
@@ -4884,7 +4884,7 @@ public class IndexController
 //															inn.setSpecialRuns("0");
 //														} 
 //														else {
-//															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+//															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 //														}
 //													}
 //												}
@@ -4922,7 +4922,7 @@ public class IndexController
 //															inn.setSpecialRuns("0");
 //														} 
 //														else {
-//															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+//															inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 //														}
 //													}
 //												}
@@ -4948,7 +4948,7 @@ public class IndexController
 //														inn.setSpecialRuns("0");
 //													} 
 													else {
-														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 													}
 												}
 											}
@@ -5266,7 +5266,7 @@ public class IndexController
 //																inn.setSpecialRuns("0");
 //															} 
 															else {
-																inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+																inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 															}
 														}
 													}
@@ -5323,7 +5323,7 @@ public class IndexController
 //																inn.setSpecialRuns("0");
 //															} 
 															else {
-																inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+																inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 															}
 														}
 													}
@@ -5392,7 +5392,7 @@ public class IndexController
 //																	inn.setSpecialRuns("0");
 //																} 
 																else {
-																	inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+																	inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 																}
 															}
 														}
@@ -5907,7 +5907,7 @@ public class IndexController
 //														inn.setSpecialRuns("0");
 //													} 
 													else {
-														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+														inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 													}
 												}
 											}
@@ -5961,7 +5961,7 @@ public class IndexController
 //													inn.setSpecialRuns("0");
 //												} 
 												else {
-													inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) - ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2)));
+													inn.setSpecialRuns((inn.getTotalRuns() - challengeEvent.getEventRuns()) == 0 ? "0" : "-" + ((inn.getTotalRuns() - challengeEvent.getEventRuns()) / 2));
 												}
 											}
 										}
