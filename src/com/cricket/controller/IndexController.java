@@ -69,7 +69,7 @@ public class IndexController
 	@Autowired
 	CricketService cricketService;
 
-	public String expiry_date = "2026-12-31";
+	public String expiry_date = "2027-12-31";
 	public String current_date = "";
 	public String error_message = "";
 	public Speed session_speed = new Speed();
