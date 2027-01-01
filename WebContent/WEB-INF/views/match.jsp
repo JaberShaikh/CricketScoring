@@ -97,8 +97,8 @@
 				    
 				      <div id="load_setup_match">
 
-						<div class="d-flex align-items-end gap-1">
-						  <div class="d-flex gap-2 align-items-end">
+						<div class="match-toolbar d-flex align-items-end flex-wrap gap-2">
+						  <div class="match-toolbar-main d-flex gap-2 align-items-end flex-wrap">
 						
 						    <!-- Setup Button -->
 						    <button type="button" id="setup_match_btn" name="setup_match_btn"
@@ -142,10 +142,17 @@
 						    </div>
 						
 						  </div>
+						  <div id="select_wagon_shot_div" class="d-flex align-items-center gap-2">
+						    <label for="select_wagon_shot" class="form-label mb-0">Wagon Shots</label>
+						    <select id="select_wagon_shot" name="select_wagon_shot" class="form-select form-select-sm w-auto">
+						      <option value=""></option>
+						      <option value="wagon">Wagon</option>
+						      <option value="wagon_shots">Wagon and Shots</option>
+					    </select>
+					  </div>
 						</div>
-						
-				        <div id="start_pause_match_time_div" class="mt-2" style="display:none;">
-				          <div class="row g-2 align-items-center flex-nowrap">
+						<div id="start_pause_match_time_div" class="mt-2 w-100">
+						    <div class="row g-2 align-items-center flex-wrap">
 				            <div id="match_data_update_div" class="col-auto" style="display:none;">
 				              <div class="d-flex align-items-center gap-2">
 				                <label for="matchDataUpdate" class="form-label mb-0">Match Update</label>
@@ -173,17 +180,6 @@
 				                        onchange="processUserSelection(this)">
 				                  <option value="pause">Pause</option>
 				                  <option value="start">Start</option>
-				                </select>
-				              </div>
-				            </div>
-				            <div id="select_wagon_shot_div" class="col-auto">
-				              <div class="d-flex align-items-center gap-2">
-				                <label for="select_wagon_shot" class="form-label mb-0">Wagon Shots</label>
-				                <select id="select_wagon_shot" name="select_wagon_shot"
-				                        class="form-select form-select-sm w-auto">
-				                  <option value=""></option>
-				                  <option value="wagon">Wagon</option>
-				                  <option value="wagon_shots">Wagon and Shots</option>
 				                </select>
 				              </div>
 				            </div>

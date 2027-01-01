@@ -6201,11 +6201,12 @@ function addItemsToList(whatToProcess, dataToProcess)
 					table = document.createElement('table');
 					table.setAttribute('class', 'table table-bordered');
 					table.style.fontSize = "12px";
-					table.style.tableLayout = 'auto';    
-					table.style.width = 'auto';          
-					table.style.maxWidth = 'none';
-					table.style.whiteSpace = 'nowrap';   
-					
+					table.style.tableLayout = 'auto';
+					table.style.width = '100%';
+					table.style.minWidth = '450px';
+					table.style.maxWidth = '100%';
+					table.style.whiteSpace = 'nowrap';
+										
 					tr = document.createElement('tr');
 					for (var j = 0; j <= 4; j++) {
 					    th = document.createElement('th'); //column
@@ -6379,22 +6380,20 @@ function addItemsToList(whatToProcess, dataToProcess)
 					
 					table.appendChild(tbody);
 
-				    div = document.createElement('div');
-				    div.className = 'row';
-					div.style.display = 'flex';
-					div.style.flexWrap = 'nowrap';
-					div.style.alignItems = 'flex-start';
+					div = document.createElement('div');
+					div.className = 'row match-scorecards g-2';
 					div.style.width = '100%';
+					div.style.margin = '0';
 
 				    linkDiv = document.createElement('div');
-				    linkDiv.className = 'col-md-6 card-col';
-					linkDiv.style.flex = '0 0 auto';
-					linkDiv.style.minWidth = 'max-content';   
-					linkDiv.style.boxSizing = 'border-box';  
-					linkDiv.style.overflow = 'visible';  
+					linkDiv.className = 'col-12 col-lg-6 card-col';  
 				    
-					linkDiv.appendChild(header_text);				
-					linkDiv.appendChild(table);
+					linkDiv.appendChild(header_text);
+					var tableWrapper = document.createElement('div');
+					tableWrapper.className = 'table-responsive w-100';
+					tableWrapper.appendChild(table);
+					linkDiv.appendChild(tableWrapper);
+					
 					div.appendChild(linkDiv);
 									
 					// Bowling card
@@ -6407,11 +6406,12 @@ function addItemsToList(whatToProcess, dataToProcess)
 					table = document.createElement('table');
 					table.setAttribute('class', 'table table-bordered');
 					table.style.fontSize = "12px";
-					table.style.tableLayout = 'auto';    
-					table.style.width = 'auto';          
-					table.style.maxWidth = 'none';
-					table.style.whiteSpace = 'nowrap';   
-
+					table.style.tableLayout = 'auto';
+					table.style.width = '100%';
+					table.style.minWidth = '450px';
+					table.style.maxWidth = '100%';
+					table.style.whiteSpace = 'nowrap';
+					
 					tr = document.createElement('tr');
 					for (var j = 0; j <= 4; j++) {
 					    th = document.createElement('th'); //column
@@ -6473,14 +6473,13 @@ function addItemsToList(whatToProcess, dataToProcess)
 					table.appendChild(tbody);
 
 				    linkDiv = document.createElement('div');
-				    linkDiv.className = 'col-md-6 card-col';
-					linkDiv.style.flex = '0 0 auto';
-					linkDiv.style.minWidth = 'max-content';     
-					linkDiv.style.boxSizing = 'border-box';
-					linkDiv.style.overflow = 'visible';  
-				    
-					linkDiv.appendChild(header_text);				
-					linkDiv.appendChild(table);
+					linkDiv.className = 'col-12 col-lg-6 card-col';				    
+					linkDiv.appendChild(header_text);
+					var tableWrapper = document.createElement('div');
+					tableWrapper.className = 'table-responsive w-100';
+					tableWrapper.appendChild(table);
+					linkDiv.appendChild(tableWrapper);
+					
 					div.appendChild(linkDiv);
 
 					document.getElementById('inning_div').appendChild(div);

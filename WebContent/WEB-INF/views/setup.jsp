@@ -221,8 +221,8 @@
                               </div>
                            </div>
 							<div id="target_div"
-							     class="form-group d-flex align-items-center mb-2"
-							     style="margin-bottom:5px; gap:8px; flex-wrap: nowrap;">
+							     class="form-group d-flex align-items-center flex-wrap mb-2 setup-target-controls"
+							     style="margin-bottom:5px; gap:8px;">
 							  <label for="targetRuns" class="form-label mb-0" style="white-space:nowrap;">Target Runs</label>
 							  <input type="text" id="targetRuns" name="targetRuns" class="form-control form-control-sm floatlabel custom-small-border" style="width:50px;">
 							  <label for="targetType" class="form-label mb-0" style="white-space:nowrap;">Target Type</label>
@@ -282,7 +282,7 @@
 						      </select>
 						   </div>
 						</div>
-                           <table class="table table-striped table-bordered">
+                           <table class="table table-striped table-bordered setup-team-selection-table">
                               <thead>
                                  <tr>
                                     <th>
@@ -316,7 +316,7 @@
                                  </tr>
                               </thead>
                            </table>
-                           <div id="team_selection_div" class="text-center" style="display:none;"> </div>
+                           <div id="team_selection_div" class="text-center setup-team-selection-scroll" style="display:none;"> </div>
                            <div id="save_match_div" class="form-group d-flex flex-wrap align-items-center gap-2 mb-2" style="margin-bottom:5px;display:none;"> 
                            		<button style="background-color:#2E008B;color:#FEFEFE;" class="btn btn-sm" type="button" name="save_match_btn" 
                            		id="save_match_btn" onclick="processUserSelection(this)"> <i class="fas fa-save"></i> Save Match</button> 
